@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio | Marcelo Filho</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+  <header>
+    <h1>Marcelo Filho</h1>
+    <p>Técnico em Informática</p>
+    <button id="toggle-dark-mode" class="dark-toggle" aria-label="Alternar Modo Escuro">
+  <i class="fas fa-lightbulb"></i>
+</button>
+    <script>
+  const button = document.getElementById('toggle-dark-mode');
+  const body = document.body;
+
+  button.addEventListener('click', () => {
+    body.classList.toggle('dark-mode');
+  });
+</script>
+
+    <nav>
+      <a href="#sobre">QUEM SOU EU?</a>
+      <a href="#projetos">PROJETOS</a>
+      <a href="#contato">CONTATO</a>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h2>Quem sou eu?</h2>
+    <p>Sou um técnico em informática formado na ETEC de Mauá que está sempre em busca de crescimento profissional. Possuo conhecimento em desenvolvimento web, hardware e software e suporte técnico, embora ainda não possua experiência prática nesses campos.</p>
+  </section>
+
+  <section id="projetos">
+    <h2>Meus Projetos</h2>
+    <div class="projetos">
+        <p>Apesar de estar começando no mundo da informática, já tenho um projeto e pretendo ter outros futuramente.</p>
+      <div class="card">
+        <h3>1° projeto:</h3>
+        <p>Uma plataforma digital ligada ao sistema da ETEC para prestar ajuda psicológica aos alunos da mesma (inclusive, este é meu TCC 😁).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Entre em contato por email: <a href="marcelo.couto2319@gmail.com">marcelo.couto2319@gmail.com</a></p>
+    <p> ou pelo Whatsapp: <a href="https://wa.me/5511976892902" target="_blank">(11) 97689-2902</a></p>
+  </section>
+
+  <footer>
+      <div class="redes-sociais">
+    <a href="https://github.com/Marcelofilho2319" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="https://instagram.com/maruzin_" target="_blank"><i class="fab fa-instagram"></i></a>
+  </div>
+    <p>&copy; 2025 Marcelo Filho. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
